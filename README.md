@@ -1,4 +1,4 @@
-+<img src="./assets/banner.gif" width="100%" alt="책 물류센터 픽셀 아트 배너" />
+<img src="./assets/banner.gif" width="100%" alt="책 물류센터 픽셀 아트 배너" />
 
 <h3>반갑습니다, 박수진입니다 👏</h3>
 
